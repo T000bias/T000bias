@@ -1,4 +1,4 @@
-<h1>Hi, I'm Rodney, an <a href="https://www.linkedin.com/in/rodney-foster-jr-b17362119/">IT Professional</a>☺</h1>
+<h1>Hi, I'm Rodney, an <a href="https://www.linkedin.com/in/rodney-foster-jr-b17362119/">IT Professional</a></h1>
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
